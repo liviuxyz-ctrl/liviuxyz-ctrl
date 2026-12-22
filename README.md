@@ -2,10 +2,6 @@
   <img src="assets/header.svg" alt="Liviu Stăniloiu — full-stack engineer, Python / React / applied AI" width="100%">
 </p>
 
-<p align="center">
-      <strong><a href="https://www.linkedin.com/in/liviu-st%C4%83niloiu/">Connect on LinkedIn</a></strong>
-</p>
-
 ```console
 $ cat about.txt
 Full-stack software engineer in Timișoara, Romania. Independent (B2B).
