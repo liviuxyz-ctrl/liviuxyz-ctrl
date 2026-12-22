@@ -2,6 +2,11 @@
   <img src="assets/header.svg" alt="Liviu Stăniloiu — full-stack engineer, Python / React / applied AI" width="100%">
 </p>
 
+<p align="center">
+  <strong><a href="https://github.com/liviuxyz-ctrl/cv/blob/main/Liviu_Staniloiu_CV.pdf">Open CV (PDF)</a></strong> &nbsp; · &nbsp;
+  <a href="https://github.com/liviuxyz-ctrl/cv">LaTeX source and project highlights</a>
+</p>
+
 ```console
 $ cat about.txt
 Full-stack software engineer in Timișoara, Romania. Independent (B2B).
