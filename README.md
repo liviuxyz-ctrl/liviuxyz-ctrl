@@ -3,8 +3,7 @@
 </p>
 
 <p align="center">
-  <strong><a href="https://github.com/liviuxyz-ctrl/cv/blob/main/Liviu_Staniloiu_CV.pdf">Open CV (PDF)</a></strong> &nbsp; · &nbsp;
-  <a href="https://github.com/liviuxyz-ctrl/cv">LaTeX source and project highlights</a>
+      <strong><a href="https://www.linkedin.com/in/liviu-st%C4%83niloiu/">Connect on LinkedIn</a></strong>
 </p>
 
 ```console
