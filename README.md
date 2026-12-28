@@ -16,7 +16,7 @@ MSc Big Data — West University of Timișoara.
 |---|---|---|
 | [chaptermind](https://github.com/liviuxyz-ctrl/chaptermind) | 🟢 running | Search & Q&A across YouTube videos — browser extension + Knowledge Studio, hybrid keyword/embedding RAG, AI chapter skipping, local/cloud model routing |
 | [claude-watchdog](https://github.com/liviuxyz-ctrl/claude-watchdog) | 🟢 running | Supervisor daemon that keeps long autonomous agent sessions alive, detects stalls, and restarts cleanly |
-| [pycharm-inspector-copy](https://github.com/liviuxyz-ctrl/pycharm-inspector-copy) | 🟢 running | PyCharm/IntelliJ plugin: copy inspection errors as structured, LLM-ready Markdown |
+| [open-lg-deck](https://github.com/liviuxyz-ctrl/open-lg-deck) | 🟢 running | Clean-room LG webOS TV command center — 2.0 MB Android Compose APK, zero-dep Node 22 LAN bridge with Pointer-Lock air-mouse & YouTube Ad Guard, and 21-tool MCP server |
 | [TeachingReactNative](https://github.com/liviuxyz-ctrl/TeachingReactNative) | 🟢 mentoring | Hands-on React Native teaching material with Expo — banking app, auth, navigation, Strapi backend |
 
 ### `$ ls ~/stack`
