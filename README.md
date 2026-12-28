@@ -13,21 +13,19 @@ MSc Big Data — West University of Timișoara.
 ### `$ systemctl status --featured`
 
 | Service | Status | What it does |
-| --- | --- | --- |
-| [chaptermind](https://github.com/liviuxyz-ctrl/chaptermind) | 🟢 running | AI research assistant for YouTube — Chrome side panel + Knowledge Studio, hybrid keyword/embedding RAG, AI chapter skipping, and per-task local/cloud model routing |
-| [hybrid-ui-agent](https://github.com/liviuxyz-ctrl/hybrid-ui-agent) | 🟢 running | AI agent runtime that drives real Linux apps through the accessibility tree, then verifies the state change actually happened. X11, Wayland, and MCP |
+|---|---|---|
+| [chaptermind](https://github.com/liviuxyz-ctrl/chaptermind) | 🟢 running | Search & Q&A across YouTube videos — browser extension + Knowledge Studio, hybrid keyword/embedding RAG, AI chapter skipping, local/cloud model routing |
+| [hybrid-ui-agent](https://github.com/liviuxyz-ctrl/hybrid-ui-agent) | 🟢 running | AI agent runtime that drives real Linux apps through the accessibility tree, then checks the change really happened. X11, Wayland and MCP |
 | [open-lg-deck](https://github.com/liviuxyz-ctrl/open-lg-deck) | 🟢 running | Clean-room LG webOS TV command center — 2.0 MB Android Compose APK, zero-dep Node 22 LAN bridge with Pointer-Lock air-mouse & YouTube Ad Guard, and 21-tool MCP server |
-| [claude-watchdog](https://github.com/liviuxyz-ctrl/claude-watchdog) | 🟢 running | Zero-dependency supervisor daemon for long-running Claude Code sessions — OS sleep inhibition, transcript rate-limit backoff, and automatic crash recovery |
 
 ### `$ ls ~/stack`
 
 ![Python](https://img.shields.io/badge/Python-0d1117?style=flat-square&logo=python&logoColor=ffd43b)
 ![Django](https://img.shields.io/badge/Django-0d1117?style=flat-square&logo=django&logoColor=44b78b)
 ![FastAPI](https://img.shields.io/badge/FastAPI-0d1117?style=flat-square&logo=fastapi&logoColor=009688)
-![TypeScript](https://img.shields.io/badge/TypeScript-0d1117?style=flat-square&logo=typescript&logoColor=3178c6)
 ![React](https://img.shields.io/badge/React-0d1117?style=flat-square&logo=react&logoColor=61dafb)
 ![Next.js](https://img.shields.io/badge/Next.js-0d1117?style=flat-square&logo=nextdotjs&logoColor=white)
-![Kotlin](https://img.shields.io/badge/Kotlin-0d1117?style=flat-square&logo=kotlin&logoColor=7f52ff)
+![TypeScript](https://img.shields.io/badge/TypeScript-0d1117?style=flat-square&logo=typescript&logoColor=3178c6)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0d1117?style=flat-square&logo=postgresql&logoColor=4169e1)
 ![Docker](https://img.shields.io/badge/Docker-0d1117?style=flat-square&logo=docker&logoColor=2496ed)
 ![Cloudflare](https://img.shields.io/badge/Cloudflare-0d1117?style=flat-square&logo=cloudflare&logoColor=f38020)
